@@ -1,0 +1,10 @@
+SIMULATED EXAMPLE ONLY - THESE ARE NOT REAL HEALTH MEASUREMENTS.
+ets Jul 29 2019 12:21:46
+HEALTH HUB SEN0518 V2
+MAX [0x57] RESPONSE RECEIVED.
+AHT20 | Temperature: 21.36 C | Humidity: 54.93 %RH
+MAX: I2C packet received; measurement not ready yet. Keep your finger still.
+MAX MODULE DATA | Heart rate: 72 BPM | SpO2: 98 %
+AHT20 | Temperature: 21.42 C | Humidity: 54.80 %RH
+MAX MODULE DATA | Heart rate: 73 BPM | SpO2: 98 %
+MAX: could not read the data packet; will retry the connection.

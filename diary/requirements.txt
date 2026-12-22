@@ -1,0 +1,2 @@
+# Yalnizca ESP32 USB sensor okumasi icin; gunluk standart Python ile calisir.
+pyserial>=3.5,<4

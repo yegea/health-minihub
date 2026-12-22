@@ -1,0 +1,25 @@
+# Sensor and diary output
+data/
+demo_data/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Python and Arduino build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+*.elf
+*.bin
+

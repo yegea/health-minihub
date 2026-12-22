@@ -1,0 +1,33 @@
+{
+  "updated_on": "2026-12-22",
+  "current_focus": "Verify live recording from the two-sensor ESP32 prototype.",
+  "completed": [
+    "Built the daily-entry and energy comparison CLI with local CSV storage.",
+    "Read and recorded AHT20 temperature and humidity over USB.",
+    "Ran the AHT20 and SEN0518 together on a shared I2C bus.",
+    "Prepared the Python CSV logger and verified it with simulated input and software tests."
+  ],
+  "stages": [
+    {
+      "status": "NEXT",
+      "title": "Verify live CSV recording",
+      "detail": "Record data from the V2 sketch, check both measurement files, and check reconnection."
+    },
+    {
+      "status": "PLANNED",
+      "title": "Mount the prototype and evaluate an additional sensor",
+      "detail": "Measure the parts, secure the wiring, then test an additional I2C module on its own."
+    },
+    {
+      "status": "PLANNED",
+      "title": "Add measurement sessions and history",
+      "detail": "Add a user-started finger measurement mode, device status, and a shared dashboard."
+    },
+    {
+      "status": "LATER",
+      "title": "Build a soldered prototype and independent storage",
+      "detail": "Move the stable wiring to perfboard and evaluate local storage, power, and Wi-Fi."
+    }
+  ],
+  "next_action": "Close Arduino Serial Monitor and run the root sensor_logger.py against the current serial port."
+}
